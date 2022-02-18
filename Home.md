@@ -1,30 +1,32 @@
-Sample of RPG made by following a cource.
+Sample of Arcade shooter made by following a course.
 
 # Description
-The game is a 3D with top-down view camera, following player. 
-Several types of enemy with pursuit and patrolling behaviour.
-4 types of weapons
-2 location
-Saving\Loading system
-## Controlls:
-LMB - Walk
-LMB - Attack target
-S - Save
-L - Load
-## WEapons
-There are 4 types of weapons: 
-1. Sword
-2. Bow
-3. Fireball
-4. Melee
-With Melee one available by default and 3 others gaind by picking up one of the pickups near the spawn point.
-![Weapon pick-ups](https://i.imgur.com/UvDYQ3g.png)
-Guard types differs by their weapons and color of clothes.
-![Archer guard attacks Player](https://i.imgur.com/DO5dwgA.png)
-## Locations
-Main location - local village with several groups of hostile guards
-![Local Village](https://i.imgur.com/Psk164v.png)
-Transfer location - Mountain track
-![Mountain track](https://i.imgur.com/5mPp0SC.png)
-## Saving system
-Game autosaves when moving between locations. Manual load\save available as well. At the loading time states of all entities (player health, weapon, position, enemy health and position) are loaded.
+The game is a 2D where you control a space ship and destroy enemy space ships, thrying to achieve highest score. 
+Highscore system.
+3 types of powerups
+Pause menu
+Coop mode
+## Controlls
+WASD - Movement
+Arrow keys - Alternative movement (Player 2)
+Left Shift - Attack
+Space Bar - Alternative attack (Player 2)
+P - Pause
+R - Restart
+## Highscore system
+Destroying enemy ship adds 10 points to your Score. This Score is traced throughout playthroughs.
+![Starting point](https://i.imgur.com/Qu7Udap.png)
+![Game over screen](https://i.imgur.com/nz5GplL.png)
+## Power-ups
+There are 3 types of power-ups: 
+1. Triple Shot - launches 3 laser shots per attack for 5 seconds
+2. Speed - increeses ship's movement speed by 1.5x
+3. Shield - adds a protective shield that can take one hit and save your life
+![Shield power-up](https://i.imgur.com/JtQbOlj.png)
+## Pause menu
+Pauses the game with options to continue or to go to the main menu, from which you can access coop mode.
+![Pause menu](https://i.imgur.com/JvbRDaF.png)
+![Main menu](https://i.imgur.com/zCz2FGf.png)
+## Coop mode
+Game mode for two players, using same PC
+![Coop mode](https://i.imgur.com/Kz9LpXz.png)
